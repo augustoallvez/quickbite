@@ -117,10 +117,10 @@ quickbite/
 
 ## 👥 Membros da Squad
 
-| Nome | GitHub | Responsabilidade |
+|      Nome       |               GitHub                     |              Responsabilidade              |
 |---|---|---|
 | Nome Completo 1 | [@usuario1](https://github.com/usuario1) | Setup, estrutura base e documentação |
-| Nome Completo 2 | [@usuario2](https://github.com/usuario2) | Backend (modelos, rotas e API) |
+| Deyvison Silva  | [@DeyvisonSSilva](https//github.com/DeyvisonSSilva)) | Backend (modelos, rotas e API) |
 | Nome Completo 3 | [@usuario3](https://github.com/usuario3) | Frontend (HTML, CSS e JS) |
 | Nome Completo 4 | [@usuario4](https://github.com/usuario4) | Docker e CI/CD |
 
