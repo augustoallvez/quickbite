@@ -52,7 +52,7 @@ O **QuickBite** é uma aplicação web full-stack de delivery. O sistema permite
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/SEU_USUARIO/quickbite.git
+git clone https://github.com/augustoallvez/quickbite.git
 cd quickbite
 
 # 2. Configure as variáveis de ambiente
