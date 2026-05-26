@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickBite 🍔</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <div class="logo">Quick<span>Bite</span> 🍔</div>
+    <button class="cart-btn" onclick="openCart()">
+      🛒 Carrinho
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="badge">🚀 Entrega em até 40 minutos</div>
+    <h1>Comida boa,<br><em>entregue rápido.</em></h1>
+    <p>Os melhores sabores da cidade na sua porta</p>
+  </section>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="container">
+
+    <!-- ABAS -->
+    <div class="tabs">
+      <button class="tab active" onclick="showTab('menu')">🍽 Cardápio</button>
+      <button class="tab" onclick="showTab('orders')">📦 Meus Pedidos</button>
+    </div>
+
+    <!-- ABA CARDÁPIO -->
+    <div id="menuTab">
+      <div class="categories" id="categories"></div>
+      <div id="menuGrid" class="menu-grid">
+        <div class="loading">
+          <div class="spinner"></div>
+          Carregando cardápio...
+        </div>
+      </div>
+    </div>
+
+    <!-- ABA PEDIDOS -->
+    <div id="ordersTab" style="display:none">
+      <div class="section-title">Seus pedidos</div>
+      <div id="ordersList">
+        <div class="empty-state">
+          <div class="empty-icon">📭</div>
+          Nenhum pedido ainda.
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /container -->
+
+  <!-- OVERLAY DO CARRINHO -->
+  <div class="overlay" id="cartOverlay" onclick="closeCartIfOutside(event)">
+    <div class="cart-panel" id="cartPanel">
+      <div id="cartContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
