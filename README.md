@@ -119,7 +119,7 @@ quickbite/
 
 |      Nome       |               GitHub                     |              Responsabilidade              |
 |---|---|---|
-| Nome Completo 1 | [@usuario1](https://github.com/usuario1) | Setup, estrutura base e documentação |
+| Augusto alves | [@augustoallvez](https://github.com/augustoallvez) | Setup, estrutura base e documentação |
 | Deyvison Silva  | [@DeyvisonSSilva](https//github.com/DeyvisonSSilva)) | Backend (modelos, rotas e API) |
 | Nome Completo 3 | [@usuario3](https://github.com/usuario3) | Frontend (HTML, CSS e JS) |
 | Nome Completo 4 | [@usuario4](https://github.com/usuario4) | Docker e CI/CD |
