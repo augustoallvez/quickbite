@@ -121,8 +121,8 @@ quickbite/
 |---|---|---|
 | Augusto alves | [@augustoallvez](https://github.com/augustoallvez) | Setup, estrutura base e documentação |
 | Deyvison Silva  | [@DeyvisonSSilva](https://github.com/DeyvisonSSilva) | Backend (modelos, rotas e API) |
-| Nome Completo 3 | [@usuario3](https://github.com/usuario3) | Frontend (HTML, CSS e JS) |
-| Nome Completo 4 | [@usuario4](https://github.com/usuario4) | Docker e CI/CD |
+| Nome Completo 3 | [@letrodrigueszz](https://github.com/letrodrigueszz) | Frontend (HTML, CSS e JS) |
+| Nome Completo 4 | [@Pedro.silva](https://github.com/usuario4) | Docker e CI/CD |
 
 ---
 
