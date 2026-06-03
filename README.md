@@ -1,6 +1,6 @@
 # 🍔 QuickBite — Sistema de Delivery Online
 
-![CI — Docker Build](https://github.com/SEU_USUARIO/quickbite/actions/workflows/ci.yml/badge.svg)
+![CI — Docker Build](https://github.com/augustoallvez/quickbite/actions/workflows/ci.yml/badge.svg)
 
 > Plataforma de delivery que conecta clientes a restaurantes locais, permitindo navegar pelo cardápio, montar pedidos e acompanhar o status em tempo real.
 
